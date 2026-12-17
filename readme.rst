@@ -1,5 +1,5 @@
 ###################
-Restorant
+
 ###################
 
-Sistem Informasi Pemesanan Restoran
+Project Kecil
